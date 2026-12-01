@@ -59,7 +59,7 @@
 		"jsdom": "^31.0.0",
 		"path": "^0.12.7",
 		"prettier": "^3.9.10",
-		"prettier-plugin-svelte": "^4.1.1",
+		"prettier-plugin-svelte": "^4.2.0",
 		"rollup": "^4.68.4",
 		"sass-embedded": "^1.108.1",
 		"sirv-cli": "^3.0.1",
