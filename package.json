@@ -53,7 +53,7 @@
 		"@types/twitter-text": "^3.1.10",
 		"@vitest/ui": "^5.1.0",
 		"eslint": "^10.14.0",
-		"eslint-config-prettier": "^10.1.8",
+		"eslint-config-prettier": "^10.1.9",
 		"eslint-plugin-svelte": "3.24.1",
 		"globals": "^17.14.0",
 		"jsdom": "^31.0.0",
