@@ -20,9 +20,9 @@
 	>
 		{count.remaining}
 		{$t('x.remaining')} · {$t('x.standard_post')}
-		{#if count.state !== 'normal'}<span class="block"
-				>⚠ {$t(count.state === 'over' ? 'x.over_limit' : 'x.near_limit')}</span
-			>{/if}
+		{#if count.state !== 'normal'}<span class="block">
+				⚠ {$t(count.state === 'over' ? 'x.over_limit' : 'x.near_limit')}
+			</span>{/if}
 	</div>
 {:else}
 	<div
