@@ -38,10 +38,11 @@
 						viewBox="0 0 24 24"
 						class="h-5 w-5 mr-2"
 						fill="currentColor"
-						><path
+					>
+						<path
 							d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.2-8.4L.8 2h6.5l4.5 6.8L18.9 2ZM17.8 20h1.7L6.3 4H4.5l13.3 16Z"
-						/></svg
-					>{:else}
+						/>
+					</svg>{:else}
 					<svg
 						xmlns="http://www.w3.org/2000/svg"
 						class="h-5 w-5 mr-2"

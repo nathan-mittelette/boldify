@@ -206,12 +206,11 @@
 							aria-pressed="false"
 							aria-label="overline"
 						>
-							<svg viewBox="0 0 18 18"
-								><path class="ql-stroke" d="M5,3V9a4.012,4.012,0,0,0,4,4H9a4.012,4.012,0,0,0,4-4V3"
+							<svg viewBox="0 0 18 18">
+								<path class="ql-stroke" d="M5,3V9a4.012,4.012,0,0,0,4,4H9a4.012,4.012,0,0,0,4-4V3"
 								></path>
-								<rect class="ql-fill" height="1" rx="0.5" ry="0.5" width="14" x="2" y="0"
-								></rect></svg
-							>
+								<rect class="ql-fill" height="1" rx="0.5" ry="0.5" width="14" x="2" y="0"></rect>
+							</svg>
 						</button>{/if}
 				</span>
 				<span class="ql-formats">
