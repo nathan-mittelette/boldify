@@ -72,8 +72,10 @@
 						href="https://www.linkedin.com/in/nathan-mittelette/"
 						target="_blank"
 						rel="noopener"
-						class="text-footer-link hover:text-white transition-colors">Nathan Mittelette</a
-					>.
+						class="text-footer-link hover:text-white transition-colors"
+					>
+						Nathan Mittelette
+					</a>.
 				</p>
 				<div class="flex items-center gap-2 flex-wrap">
 					{#each languages as lang (lang)}
@@ -99,8 +101,10 @@
 							class="text-neutral-300 hover:text-white underline"
 							href={resolve(
 								platforms[platform === 'x' ? 'linkedin' : 'x'].home($locale ?? 'fr').slice(1)
-							)}>{platform === 'x' ? 'LinkedIn' : 'X (Twitter)'}</a
+							)}
 						>
+							{platform === 'x' ? 'LinkedIn' : 'X (Twitter)'}
+						</a>
 					</li>
 					<li>
 						<a
