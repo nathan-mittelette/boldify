@@ -60,7 +60,7 @@
 		"path": "^0.12.7",
 		"prettier": "^3.10.1",
 		"prettier-plugin-svelte": "^4.2.0",
-		"rollup": "^4.69.3",
+		"rollup": "^4.70.2",
 		"sass-embedded": "^1.108.2",
 		"sirv-cli": "^3.0.1",
 		"svelte": "^5.60.0",
