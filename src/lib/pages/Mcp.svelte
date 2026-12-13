@@ -329,9 +329,9 @@
 			<!-- Divider -->
 			<div class="flex items-center gap-6 mb-20">
 				<div class="flex-1 h-px bg-neutral-200"></div>
-				<span class="text-neutral-400 text-sm font-medium uppercase tracking-widest"
-					>{$t('mcp.or_separator')}</span
-				>
+				<span class="text-neutral-400 text-sm font-medium uppercase tracking-widest">
+					{$t('mcp.or_separator')}
+				</span>
 				<div class="flex-1 h-px bg-neutral-200"></div>
 			</div>
 

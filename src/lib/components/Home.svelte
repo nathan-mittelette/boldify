@@ -84,8 +84,10 @@
 					class="text-primary underline"
 					href={resolve(
 						platforms[platform() === 'x' ? 'linkedin' : 'x'].home($locale ?? 'fr').slice(1)
-					)}>{platform() === 'x' ? 'LinkedIn' : 'X (Twitter)'} →</a
+					)}
 				>
+					{platform() === 'x' ? 'LinkedIn' : 'X (Twitter)'} →
+				</a>
 			</p>
 			<!-- Editor + Preview -->
 			<div class="flex flex-col lg:flex-row gap-8 lg:gap-12">

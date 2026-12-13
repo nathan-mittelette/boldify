@@ -53,14 +53,15 @@
 				<p>
 					<span
 						class="text-sm font-semibold text-[#000000E5] hover:text-[#0A66C2FF] hover:underline"
-						>{name}
+					>
+						{name}
 					</span><span class="text-sm font-light text-[#00000099]">• {degree}</span>
 				</p>
 				<p class="text-xs text-[#00000099]">{position}</p>
 				<div class="flex justify-start">
 					<span class="text-xs text-[#00000099]">{timePosted} • </span>
-					<span class="ml-1"
-						><svg
+					<span class="ml-1">
+						<svg
 							xmlns="http://www.w3.org/2000/svg"
 							viewBox="0 0 16 16"
 							data-supported-dps="16x16"
@@ -73,8 +74,8 @@
 							<path
 								d="M8 1a7 7 0 107 7 7 7 0 00-7-7zM3 8a5 5 0 011-3l.55.55A1.5 1.5 0 015 6.62v1.07a.75.75 0 00.22.53l.56.56a.75.75 0 00.53.22H7v.69a.75.75 0 00.22.53l.56.56a.75.75 0 01.22.53V13a5 5 0 01-5-5zm6.24 4.83l2-2.46a.75.75 0 00.09-.8l-.58-1.16A.76.76 0 0010 8H7v-.19a.51.51 0 01.28-.45l.38-.19a.74.74 0 01.68 0L9 7.5l.38-.7a1 1 0 00.12-.48v-.85a.78.78 0 01.21-.53l1.07-1.09a5 5 0 01-1.54 9z"
 							></path>
-						</svg></span
-					>
+						</svg>
+					</span>
 				</div>
 			</div>
 			<button
@@ -132,13 +133,17 @@
 				<span class="text-sm">100</span>
 			</div>
 			<div>
-				<span class="cursor-pointer text-sm text-[#00000099] hover:text-[#0A66C2FF] hover:underline"
-					>12 {$t('preview.comments')}</span
+				<span
+					class="cursor-pointer text-sm text-[#00000099] hover:text-[#0A66C2FF] hover:underline"
 				>
+					12 {$t('preview.comments')}
+				</span>
 				<span> • </span>
-				<span class="cursor-pointer text-sm text-[#00000099] hover:text-[#0A66C2FF] hover:underline"
-					>4 {$t('preview.reposts')}</span
+				<span
+					class="cursor-pointer text-sm text-[#00000099] hover:text-[#0A66C2FF] hover:underline"
 				>
+					4 {$t('preview.reposts')}
+				</span>
 			</div>
 		</div>
 		<div class="px-4 py-1 flex">
@@ -164,8 +169,8 @@
 						></path>
 					</svg>
 				</span>
-				<span class="pl-1 max-lg:hidden">{$t('preview.like')}</span></button
-			>
+				<span class="pl-1 max-lg:hidden">{$t('preview.like')}</span>
+			</button>
 			<button
 				class="flex-1 action-button{smallButtons
 					? ' action-button-small'
@@ -188,8 +193,8 @@
 						></path>
 					</svg>
 				</span>
-				<span class="pl-1 max-lg:hidden">{$t('preview.comment')}</span></button
-			>
+				<span class="pl-1 max-lg:hidden">{$t('preview.comment')}</span>
+			</button>
 			<button
 				class="flex-1 action-button{smallButtons
 					? ' action-button-small'
@@ -212,8 +217,8 @@
 						></path>
 					</svg>
 				</span>
-				<span class="pl-1 max-lg:hidden">{$t('preview.repost')}</span></button
-			>
+				<span class="pl-1 max-lg:hidden">{$t('preview.repost')}</span>
+			</button>
 			<button
 				class="flex-1 action-button{smallButtons
 					? ' action-button-small'
@@ -235,8 +240,8 @@
 						<path d="M14 2L0 6.67l5 2.64 5.67-3.98L6.7 11l2.63 5L14 2z"></path>
 					</svg>
 				</span>
-				<span class="pl-1 max-lg:hidden">{$t('preview.send')}</span></button
-			>
+				<span class="pl-1 max-lg:hidden">{$t('preview.send')}</span>
+			</button>
 		</div>
 	</div>
 </div>

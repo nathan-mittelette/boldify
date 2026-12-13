@@ -19,8 +19,10 @@
 		<a
 			href={resolve(platformUrl(target as Platform, $locale ?? 'fr', section).slice(1))}
 			aria-current={selected ? 'page' : undefined}
-			data-sveltekit-keepfocus>{platforms[target as Platform].name}</a
+			data-sveltekit-keepfocus
 		>
+			{platforms[target as Platform].name}
+		</a>
 	{/each}
 </nav>
 

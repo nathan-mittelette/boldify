@@ -84,8 +84,10 @@
 						href="https://www.linkedin.com/in/nathan-mittelette/"
 						target="_blank"
 						rel="noopener noreferrer"
-						class="text-primary hover:underline font-medium">LinkedIn</a
+						class="text-primary hover:underline font-medium"
 					>
+						LinkedIn
+					</a>
 				</p>
 				<p class="text-lg text-neutral-500 max-w-xl">
 					{$t('about.hero_desc_new')}
