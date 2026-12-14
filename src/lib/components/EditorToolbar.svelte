@@ -101,4 +101,12 @@
 			height: 1.125rem;
 		}
 	}
+	@media (max-width: 22rem) {
+		#toolbar {
+			gap: 0.25rem;
+		}
+		span:not(:first-child)::before {
+			margin-right: 0.1875rem;
+		}
+	}
 </style>
