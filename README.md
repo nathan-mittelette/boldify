@@ -94,7 +94,7 @@ You can access the Boldify application [here](https://boldify.net).
 - **SvelteKit**: JavaScript framework for building performant web applications.
 - **TypeScript**: A superset of JavaScript that adds static typing.
 - **Tailwind CSS**: Utility-first CSS framework for rapid and responsive styling.
-- **Quill.js**: Rich text editor for the web.
+- **Tiptap**: Headless editing with a plain-text schema and Unicode toolbar.
 
 ---
 

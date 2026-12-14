@@ -13,7 +13,7 @@
 	const timePosted = '4 h';
 </script>
 
-<section id="text-preview" class="py-12">
+<section id="text-preview" class="min-w-0 py-12 lg:grid lg:row-span-2 lg:grid-rows-subgrid">
 	<div class="container mx-auto px-4 lg:px-8 text-center mb-8">
 		<h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">
 			{$t('preview.section_title')}

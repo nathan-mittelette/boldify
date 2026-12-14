@@ -53,14 +53,14 @@ Each handler transforms selected text to Unicode equivalents:
 - `overline.handler.ts` - Overlined
 - `list.handler.ts` - Bullet/numbered lists
 
-`handleUpdateToText()` in `text.handler.ts` manages Quill selection, deletion, and reinsertion.
+`post-editor.ts` owns Tiptap selection, history, plain-text paste and replacement. Keep Unicode transformations in the handlers, not rich-text marks.
 
 Kit 3 imports use `#lib/*` (with `.js` for TypeScript modules). `resolve()` from `$app/paths` accepts paths without a leading slash. Adapter and preprocessor configuration lives in `vite.config.ts`.
 
 ### Key Components (`src/lib/components/`)
 
 - `Home.svelte` - Main page with editor/preview sections
-- `TextEditor.svelte` - Quill-based editor with custom toolbar
+- `TextEditor.svelte` - Tiptap editor with a custom `EditorToolbar.svelte`
 - `TextPreviewContainer.svelte` - Live formatted preview
 - `Navbar.svelte` - Navigation with language links
 - `SEOHead.svelte` - Reusable meta tags component
@@ -87,7 +87,7 @@ Tailwind CSS v4 with custom theme in `src/app.css`:
 
 - Custom color palette (primary, secondary, accent, neutral)
 - Utility classes: `.card`, `.btn`, `.section`, `.gradient-text`
-- Quill editor style overrides
+- Editor styles scoped to the Svelte editor and toolbar components
 
 ## Design and Decision Principles
 
@@ -102,7 +102,7 @@ Tailwind CSS v4 with custom theme in `src/app.css`:
 
 - SvelteKit 3 / Svelte 5 with `@sveltejs/adapter-static`
 - Tailwind CSS 4 (via `@tailwindcss/vite`)
-- Quill 2.0 for rich text editing
+- Tiptap 3 with a plain-text schema
 - svelte-i18n for localization
 - TypeScript with strict mode
 

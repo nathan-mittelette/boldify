@@ -90,13 +90,9 @@
 				</a>
 			</p>
 			<!-- Editor + Preview -->
-			<div class="flex flex-col lg:flex-row gap-8 lg:gap-12">
-				<div class="w-full lg:w-1/2">
-					<TextEditor platform={platform()} />
-				</div>
-				<div class="w-full lg:w-1/2 lg:mt-0 mt-8">
-					<TextPreviewContainer />
-				</div>
+			<div class="post-workspace grid lg:grid-cols-2 lg:gap-x-12">
+				<TextEditor platform={platform()} />
+				<TextPreviewContainer />
 			</div>
 		</div>
 	</section>
