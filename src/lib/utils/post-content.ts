@@ -1,10 +1,5 @@
 import twitterText from 'twitter-text';
 
-/** Remove exactly the terminal newline owned by Quill, retaining user line breaks. */
-export function extractPostContent(quillText: string): string {
-	return quillText.endsWith('\n') ? quillText.slice(0, -1) : quillText;
-}
-
 export function countXPost(content: string) {
 	const used = twitterText.parseTweet(content).weightedLength;
 	return {

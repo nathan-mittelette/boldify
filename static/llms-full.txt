@@ -22,7 +22,7 @@ Boldify uses Unicode mathematical alphanumeric characters (Unicode block U+1D400
 
 ### Formatting Process
 
-1. User types or pastes text into the web editor (powered by Quill.js)
+1. User types or pastes text into the web editor (powered by Tiptap)
 2. User selects text and applies a style (Bold, Italic, Strikethrough, etc.) via the toolbar
 3. The handler maps each ASCII character to its Unicode mathematical equivalent
 4. The styled text is inserted back into the editor and shown in the live LinkedIn preview card

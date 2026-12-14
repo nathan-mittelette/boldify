@@ -218,19 +218,6 @@ html {
 	background-size: 20px 20px;
 }
 
-/* Quill editor styling */
-.ql-toolbar {
-	@apply bg-white shadow-sm rounded-t border-neutral-300;
-}
-
-.ql-container {
-	@apply bg-white shadow-sm border-neutral-300 rounded-b;
-}
-
-.ql-tooltip a {
-	display: none;
-}
-
 @keyframes fade-in {
 	from {
 		opacity: 0;
