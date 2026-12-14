@@ -44,3 +44,31 @@ test('partial multiline selection, Unicode, plain-text paste and undo/redo stay 
 	await action('redo');
 	await expect(preview).toHaveJSProperty('textContent', pasted);
 });
+
+test('the 320px toolbar fits above a draft with explicit blank and trailing lines', async ({
+	page
+}) => {
+	await page.setViewportSize({ width: 320, height: 680 });
+	await page.goto('/');
+	const editor = page.locator('#editor').getByRole('textbox');
+	await expect(editor).toBeVisible();
+	const tools = page.locator('#toolbar button');
+	await expect(tools).toHaveCount(9);
+	expect(
+		await tools.evaluateAll(
+			(buttons) => new Set(buttons.map((b) => b.getBoundingClientRect().top)).size
+		)
+	).toBe(1);
+	await expect(page.locator('body')).toHaveJSProperty('scrollWidth', 320);
+	await editor.fill('A');
+	await editor.press('End');
+	await editor.press('Enter');
+	await editor.press('Shift+Enter');
+	await editor.press('b');
+	await editor.press('Enter');
+	await page.locator('.platform-switch a', { hasText: 'X' }).click();
+	await expect(page.locator('#text-preview').getByTestId('x-preview-text')).toHaveJSProperty(
+		'textContent',
+		'A\n\nb\n'
+	);
+});

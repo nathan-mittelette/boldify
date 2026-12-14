@@ -102,7 +102,7 @@
 	});
 </script>
 
-<section class="py-12 text-center">
+<section class="min-w-0 pt-12 text-center lg:pb-12 lg:grid lg:row-span-2 lg:grid-rows-subgrid">
 	<div class="px-4 lg:px-8">
 		<h2 class="text-3xl md:text-4xl font-bold mb-4">
 			{$t('editor.section_title')}
