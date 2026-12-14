@@ -39,3 +39,6 @@ _override.tf.json
 .codex
 .rtk
 .claude
+.vibe
+RTK.md
+CLAUDE.md
