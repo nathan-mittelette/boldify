@@ -18,7 +18,7 @@ const readClipboard = (
 // d'abord pour que le texte collé remplace le texte par défaut.
 const pasteReplacingAll = async (page: import('@playwright/test').Page, text: string) => {
 	await page.locator('#editor .ql-editor').click();
-	await page.locator('#editor .ql-editor').press('Control+a');
+	await page.locator('#editor .ql-editor').press('ControlOrMeta+A');
 	// ClipboardEvent constructor doesn't carry clipboardData on Firefox/WebKit,
 	// so we build a plain Event and define clipboardData on it (works everywhere).
 	await page.evaluate((t) => {
@@ -98,7 +98,7 @@ test.describe('LinkedIn empty-line fix', () => {
 		// Remplacer le contenu par défaut par un texte simple avec un paragraphe vide
 		await pasteReplacingAll(page, 'Texte en gras\n\nDeuxième paragraphe');
 		// Sélectionner tout et mettre en gras
-		await page.locator('#editor .ql-editor').press('Control+a');
+		await page.locator('#editor .ql-editor').press('ControlOrMeta+A');
 		await page.locator('#toolbar .ql-bold').click();
 		await page.waitForTimeout(300);
 

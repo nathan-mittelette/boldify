@@ -55,7 +55,7 @@ test.describe('Core Functionality Tests', () => {
 		await editor.click();
 		await page.keyboard.press('End');
 		await page.keyboard.type('Test formatting');
-		await page.keyboard.press('Control+A');
+		await page.keyboard.press('ControlOrMeta+A');
 
 		// Test each formatting button can be clicked without errors
 		await page.locator('.ql-bold').click();
