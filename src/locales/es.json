@@ -331,7 +331,7 @@
 		"with_mcp_desc": "Pide a Claude: \"Formatea este post de LinkedIn con frases clave en negrita.\" Claude llama a Boldify directamente. El resultado formateado vuelve en línea. Copia una vez y pega en LinkedIn. Un paso."
 	},
 	"x": {
-		"title": "Texto en negrita y cursiva para X (Twitter) | Boldify",
+		"title": "Negrita en Twitter (X): generador gratis | Boldify",
 		"description": "Da formato a tus publicaciones de X (Twitter) con negrita, cursiva y texto tachado. Herramienta gratuita con vista previa, sin registro.",
 		"keywords": "formato publicaciones X, texto negrita Twitter, formato tweets, cursiva Twitter, texto tachado Twitter",
 		"placeholder": "Escribe tu publicación de X…",
