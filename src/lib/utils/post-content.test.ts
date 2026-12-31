@@ -1,20 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { countXPost, extractPostContent } from './post-content';
+import { countXPost } from './post-content';
 import { boldHandler } from '../handlers/bold.handler';
 import { italicHandler } from '../handlers/italic.handler';
 import { strikeHandler } from '../handlers/strike.handler';
-
-describe('final post content', () => {
-	it.each([
-		['', ''],
-		['\n', ''],
-		['hello\n', 'hello'],
-		['hello\n\n\n', 'hello\n\n'],
-		['hello', 'hello']
-	])('extracts only Quill’s terminal newline: %j', (input, output) => {
-		expect(extractPostContent(input)).toBe(output);
-	});
-});
 
 describe('X weighted standard posts', () => {
 	it.each([
