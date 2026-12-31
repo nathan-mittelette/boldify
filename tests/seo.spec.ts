@@ -94,6 +94,24 @@ for (const language of ['fr', 'en', 'es', 'pt', 'de', 'tr', 'pl']) {
 					),
 					path
 				).toBe(false);
+				const organizations = seo.schemas.filter((schema) => schema['@type'] === 'Organization');
+				expect(organizations, path).toHaveLength(1);
+				expect(organizations[0]['@id'], path).toBe('https://boldify.net/#organization');
+				expect(organizations[0].sameAs, path).toEqual([
+					'https://github.com/nathan-mittelette/boldify',
+					'https://github.com/nathan-mittelette/boldify-mcp',
+					'https://www.linkedin.com/company/boldify-app/',
+					'https://x.com/boldifyapp',
+					'https://bsky.app/profile/boldify.net'
+				]);
+				const website = seo.schemas.find((schema) => schema['@type'] === 'WebSite');
+				expect(website?.publisher?.['@id'], path).toBe(organizations[0]['@id']);
+				if (['about', 'how-it-works', 'mcp'].includes(section)) {
+					const article = seo.schemas.find((schema) =>
+						['AboutPage', 'TechArticle'].includes(schema['@type'])
+					);
+					expect(article?.publisher?.['@id'], path).toBe(organizations[0]['@id']);
+				}
 				if (section === 'mcp') {
 					const guide = seo.schemas.find((schema) => schema['@type'] === 'TechArticle');
 					expect(guide?.url, path).toBe(seo.canonical[0]);

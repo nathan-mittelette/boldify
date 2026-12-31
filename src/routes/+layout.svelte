@@ -57,6 +57,7 @@
 	const organizationSchema = $derived({
 		'@context': 'https://schema.org',
 		'@type': 'Organization',
+		'@id': 'https://boldify.net/#organization',
 		name: 'Boldify',
 		url: 'https://boldify.net/',
 		email: 'contact@boldify.net',
@@ -64,7 +65,10 @@
 		description: $t('introduction.description'),
 		sameAs: [
 			'https://github.com/nathan-mittelette/boldify',
-			'https://github.com/nathan-mittelette/boldify-mcp'
+			'https://github.com/nathan-mittelette/boldify-mcp',
+			'https://www.linkedin.com/company/boldify-app/',
+			'https://x.com/boldifyapp',
+			'https://bsky.app/profile/boldify.net'
 		],
 		contactPoint: [
 			{
@@ -82,7 +86,8 @@
 		name: 'Boldify',
 		alternateName: 'boldify.net',
 		url: 'https://boldify.net/',
-		description: $t('home.description')
+		description: $t('home.description'),
+		publisher: { '@id': 'https://boldify.net/#organization' }
 	});
 </script>
 
