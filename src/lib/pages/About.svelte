@@ -32,6 +32,7 @@
 		},
 		publisher: {
 			'@type': 'Organization',
+			'@id': 'https://boldify.net/#organization',
 			name: 'Boldify',
 			logo: { '@type': 'ImageObject', url: 'https://boldify.net/favicon-96x96.png' }
 		}
